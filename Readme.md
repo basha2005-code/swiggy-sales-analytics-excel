@@ -2,8 +2,6 @@
 
 An interactive Excel dashboard built to analyze order trends, revenue distribution, top restaurants, and customer ratings across nearly 200,000 food delivery orders.
 
-![Dashboard Preview](dashboard-preview.png)
-
 ---
 
 ## 📌 Project Overview
